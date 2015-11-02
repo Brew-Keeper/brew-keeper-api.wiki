@@ -79,7 +79,7 @@ calculated fields:
 
 **Rating**
 * `user`
-* `rating`
+* `stars`
 
 ## ENDPOINTS
 **NOTE: all prefixed with `https://brew-keeper-api.herokuapp.com/api/`**
