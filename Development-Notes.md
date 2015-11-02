@@ -22,16 +22,16 @@
 * `user` (R)
 * `title` (R)
 * `orientation`
-* `user_rating`
+* `rating`
 * `general_recipe_comment`
-* `bean_type`
-* `bean_roast`
+* `bean_name`
+* `roast`
 * `grind`
 * `total_bean_amount`
 * `bean_units`
 * `water_type`
 * `total_water_amount`
-* `water_amount_units`
+* `water_units`
 * `temp`
 * `brew_count` (R)
 * `total_duration` (R)
@@ -54,6 +54,7 @@
 **Step**
 * `id` (R)
 * `recipe`
+* `step_number`
 * `step_title`
 * `step_detail`
 * `duration`
