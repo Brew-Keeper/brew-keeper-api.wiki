@@ -57,6 +57,8 @@
 * `step_title`
 * `step_detail`
 * `duration`
+
+(stretch)
 * `min_duration`
 * `max_duration`
 
