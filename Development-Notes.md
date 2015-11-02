@@ -7,6 +7,8 @@
 * `email`
 * `first_name`
 * `last_name`
+
+(stretch)
 * `audio`
 * `bean_amount_unit_pref`
 * `water_amount_unit_pref`
@@ -30,30 +32,29 @@
 * `bean_roast`
 * `grind`
 * `bean_amount`
+* `bean_units`
+* `water_type`
+* `water_amount`
+* `water_amount_units`
+* `temp`
+* `brew_count`
+* `total_duration`
+
+
+(stretch):
 * `max_bean_amount`
 * `min_bean_amount`
-* `bean_units`
-* `temp`
-* `max_temp`
-* `min_temp`
-* `temp_units`
-* `water_amount`
 * `water_amount_min`
 * `water_amount_max`
-* `water_amount_units`
-* `water_type`
-* `steps`
-* `brew_notes`
-* `brew_count`
-
-calculated fields:
-* `total_duration`
+* `max_temp`
+* `min_temp`
 * `max_total_duration`
 * `min_total_duration`
 
 
 **Step**
 * `id`
+* `recipe`
 * `step_title`
 * `step_detail`
 * `duration`
@@ -62,9 +63,9 @@ calculated fields:
 
 **BrewNote**
 * `id`
+* `recipe`
 * `body`
 * `timestamp`
-* `recipe`
 
 **PublicRecipe**
 * `public_ratings`
