@@ -20,18 +20,18 @@
 * `created_on` (timestamp) (R)
 * `last_brewed_on` (timestamp) (R)
 * `user` (R)
-* `title` (R)
-* `orientation`
-* `rating`
+* `title` (max_length=50) (R)
+* `orientation` (max_length=8)
+* `rating`  
 * `general_recipe_comment`
-* `bean_name`
-* `roast`
-* `grind`
+* `bean_name` (max_length=50)
+* `roast`  (max_length=15)
+* `grind`  (max_length=12)
 * `total_bean_amount`
-* `bean_units`
-* `water_type`
+* `bean_units`  (max_length=12)
+* `water_type`  (max_length=50)
 * `total_water_amount`
-* `water_units`
+* `water_units`  (max_length=12)
 * `temp`
 * `brew_count` (R)
 * `total_duration` (R)
@@ -55,9 +55,9 @@
 * `id` (R)
 * `recipe`
 * `step_number`
-* `step_title`
-* `step_detail`
-* `duration`
+* `step_title`  (max_length=50)
+* `step_detail`  (max_length=255)
+* `duration`  
 * `water_amount`
 
 (stretch)
