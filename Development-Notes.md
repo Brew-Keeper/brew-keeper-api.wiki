@@ -1,10 +1,10 @@
 ## Models
 
 **User**
-* `id`
-* `username`
-* `password`
-* `email`
+* `id` (R)
+* `username`(R)
+* `password` (R)
+* `email` (R)
 * `first_name`
 * `last_name`
 
@@ -16,18 +16,14 @@
 
 
 **Recipe** (plural `recipes` instead of `recipe_list`)
-* `id`
-* `created_on` (timestamp)
-* `last_brewed_on` (timestamp)
-* `user`
-* `creator_list` (ManyToMany(User))
-* `title`
-* `category`
+* `id` (R)
+* `created_on` (timestamp) (R)
+* `last_brewed_on` (timestamp) (R)
+* `user` (R)
+* `title` (R)
 * `orientation`
 * `user_rating`
 * `general_recipe_comment`
-* `public_status`
-* `sponsored`
 * `bean_type`
 * `bean_roast`
 * `grind`
@@ -37,8 +33,8 @@
 * `water_amount`
 * `water_amount_units`
 * `temp`
-* `brew_count`
-* `total_duration`
+* `brew_count` (R)
+* `total_duration` (R)
 
 
 (stretch):
@@ -48,12 +44,15 @@
 * `water_amount_max`
 * `max_temp`
 * `min_temp`
-* `max_total_duration`
-* `min_total_duration`
-
+* `max_total_duration` (R)
+* `min_total_duration` (R)
+* `public_status`
+* `creator_list` (ManyToMany(User))
+* `category`
+* `sponsored`
 
 **Step**
-* `id`
+* `id` (R)
 * `recipe`
 * `step_title`
 * `step_detail`
@@ -62,23 +61,23 @@
 * `max_duration`
 
 **BrewNote**
-* `id`
-* `recipe`
-* `body`
-* `timestamp`
+* `id` (R)
+* `recipe` (R)
+* `body` (R)
+* `timestamp` (R)
 
-**PublicRecipe**
+**PublicRecipe** (make "public" a user)
 * `public_ratings`
 * `public_comments`
 
 **Comment**
-* `user`
-* `body`
-* `timestamp`
+* `user` (R)
+* `body` (R)
+* `timestamp` (R)
 
 **Rating**
-* `user`
-* `stars`
+* `user` (R)
+* `stars` (R)
 
 ## ENDPOINTS
 **NOTE: all prefixed with `https://brew-keeper-api.herokuapp.com/api/`**
