@@ -27,10 +27,10 @@
 * `bean_type`
 * `bean_roast`
 * `grind`
-* `bean_amount`
+* `total_bean_amount`
 * `bean_units`
 * `water_type`
-* `water_amount`
+* `total_water_amount`
 * `water_amount_units`
 * `temp`
 * `brew_count` (R)
@@ -57,6 +57,7 @@
 * `step_title`
 * `step_detail`
 * `duration`
+* `water_amount`
 
 (stretch)
 * `min_duration`
