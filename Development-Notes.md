@@ -29,8 +29,6 @@
 * `bean_type`
 * `bean_roast`
 * `grind`
-* `max_grind`
-* `min_grind`
 * `bean_amount`
 * `max_bean_amount`
 * `min_bean_amount`
