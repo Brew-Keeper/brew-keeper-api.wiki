@@ -1,5 +1,9 @@
 ## Models
 
+(R) indicates required field
+
+(C) indicates calculated field
+
 **User**
 * `id` (R)
 * `username`(R)
@@ -16,17 +20,17 @@
 
 
 **Recipe** (plural `recipes` instead of `recipe_list`)
-* `id` (R)
-* `created_on` (timestamp) (R)
-* `last_brewed_on` (timestamp) (R)
-* `user` (R)
+* `id` (R) (C)
+* `created_on` (timestamp) (R) (C)
+* `last_brewed_on` (timestamp) (R) (C)
+* `user` (R) (Specified in URL)
 * `title` (max_length=50) (R)
 * `orientation` (max_length=8)
 * `rating`  
 * `general_recipe_comment`
 * `bean_name` (max_length=50)
 * `roast`  (max_length=15)
-* `grind`  (max_length=12)
+* `grind`  (max_length=30)
 * `total_bean_amount`
 * `bean_units`  (max_length=12)
 * `water_type`  (max_length=50)
@@ -34,7 +38,7 @@
 * `water_units`  (max_length=12)
 * `temp`
 * `brew_count` (R)
-* `total_duration` (R)
+* `total_duration` (R) (C)
 
 
 (stretch):
@@ -44,16 +48,16 @@
 * `water_amount_max`
 * `max_temp`
 * `min_temp`
-* `max_total_duration` (R)
-* `min_total_duration` (R)
+* `max_total_duration` (R) (C)
+* `min_total_duration` (R) (C)
 * `public_status`
 * `creator_list` (ManyToMany(User))
 * `category`
 * `sponsored`
 
 **Step**
-* `id` (R)
-* `recipe`
+* `id` (R) (C)
+* `recipe` (Specified in URL)
 * `step_number`
 * `step_title`  (max_length=50)
 * `step_detail`  (max_length=255)
@@ -65,10 +69,10 @@
 * `max_duration`
 
 **BrewNote**
-* `id` (R)
-* `recipe` (R)
+* `id` (R) (C)
+* `recipe` (R) (Specified in URL)
 * `body` (R)
-* `timestamp` (R)
+* `timestamp` (R) (C)
 
 **PublicRecipe** (make "public" a user)
 * `public_ratings`
@@ -77,7 +81,7 @@
 **Comment**
 * `user` (R)
 * `body` (R)
-* `timestamp` (R)
+* `timestamp` (R) (C)
 
 **Rating**
 * `user` (R)
