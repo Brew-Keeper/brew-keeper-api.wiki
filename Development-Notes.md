@@ -127,19 +127,24 @@ TBD
     - changed fields
 
 ##### `/user/{username}/recipes/{recipe_id}/steps/` (authentication required)
+- GET (list)
 - POST
     - `step_title`
     - `step_detail`
     - `duration`
 
 ##### `/user/{username}/recipes/{recipe_id}/steps/{step_id}` (authentication required)
+- GET
 - PUT/PATCH
+- DELETE
 
 ##### `/user/{username}/recipes/{recipe_id}/brew_notes/` (authentication required)
+- GET (list)
 - POST
     - `body`
 
 ##### `/user/{username}/recipes/{recipe_id}/brew_notes/{brew_note_id}` (authentication required)
+- GET
 - PUT/PATCH
     - `body`
 
