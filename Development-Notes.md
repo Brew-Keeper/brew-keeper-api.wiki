@@ -85,6 +85,7 @@
 
 **Rating**
 * `user` (R)
+* `recipe` (R) (C) (Specified in URL)
 * `stars` (R)
 
 ## ENDPOINTS
