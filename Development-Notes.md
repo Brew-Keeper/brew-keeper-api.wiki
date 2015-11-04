@@ -100,6 +100,11 @@
     - `deactivate` (stretch goal)
 
 ##### `/user/{username}` (authentication required)
+TBD
+
+##### `/user/{username}/recipes/` (authentication required)
+- POST
+    - ALL THE FIELDS
 - GET
     - `username`
     - `user_id`
@@ -113,9 +118,6 @@
         - `created_on`
         - `public_status`
 
-##### `/user/{username}/recipes/` (authentication required)
-- POST
-    - ALL THE FIELDS
 
 ##### `/user/{username}/recipes/{recipe_id}/` (authentication required)
 - GET
