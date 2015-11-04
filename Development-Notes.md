@@ -80,12 +80,13 @@
 
 **Comment**
 * `user` (R)
+* `recipe` (R)
 * `body` (R)
 * `timestamp` (R) (C)
 
 **Rating**
 * `user` (R)
-* `recipe` (R) (C) (Specified in URL)
+* `recipe` (R)
 * `stars` (R)
 
 ## ENDPOINTS
