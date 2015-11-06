@@ -90,7 +90,7 @@
 * `stars` (R)
 
 ## ENDPOINTS
-**NOTE: all prefixed with `https://brew-keeper-api.herokuapp.com/api/`**
+**NOTE: all prefixed with `https://brew-keeper-api.herokuapp.com/api`**
 
 ##### `/user/`
 - POST
@@ -149,6 +149,36 @@ TBD
 - GET
 - PUT/PATCH
     - `body`
+
+
+##### `/register/`
+- POST
+    - `username`
+    - `password`
+    - `email`
+
+##### `/login/`
+- POST
+    - `username`
+    - `password`
+
+(will return a token)
+
+
+##### `/logout/`
+- POST
+    - `token`
+
+
+##### `/change-pw/`
+- POST
+    - `username`
+    - `old_password`
+    - `new_password`
+
+
+
+SUBJECT TO CHANGE:
 
 ##### `/public/recipes/`
 - GET
