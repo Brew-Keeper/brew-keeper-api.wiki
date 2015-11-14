@@ -180,20 +180,20 @@ TBD
 
 SUBJECT TO CHANGE:
 
-##### `/public/recipes/`
+##### `/users/public/recipes/`
 - GET
     - same as user
 - POST
     - comes from making recipe public
 
-##### `/public/recipes/{recipe_id}`
+##### `/users/public/recipes/{recipe_id}`
 - GET
     - all the fields
 
-##### `/public/recipes/{recipe_id}/ratings`
+##### `/users/public/recipes/{recipe_id}/ratings`
 - POST
-    - `rating`
+    - `public_rating`
 
-##### `/public/recipes/{recipe_id}/comments`
+##### `/users/public/recipes/{recipe_id}/comments`
 - POST
-    - `body`
+    - `public_comment`
