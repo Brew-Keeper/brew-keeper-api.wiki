@@ -75,9 +75,6 @@
 * `body` (R)
 * `timestamp` (R) (C)
 
-**PublicRecipe** (make "public" a user)
-* `public_ratings`
-* `public_comments`
 
 **Comment**
 * `user` (R)
