@@ -63,6 +63,7 @@
 * `step_detail`  (max_length=255)
 * `duration`  
 * `water_amount`
+* `water_units`
 
 (stretch)
 * `min_duration`
