@@ -177,9 +177,7 @@ TBD
     - `new_password`
 
 
-
-SUBJECT TO CHANGE:
-
+**Special Endpoints for user = 'public':**
 ##### `/users/public/recipes/`
 - GET
     - same as user
@@ -190,10 +188,14 @@ SUBJECT TO CHANGE:
 - GET
     - all the fields
 
-##### `/users/public/recipes/{recipe_id}/ratings`
+##### `/users/public/recipes/{recipe_id}/steps/
+- POST
+    - all the step fields
+
+##### `/users/public/recipes/{recipe_id}/ratings/`
 - POST
     - `public_rating`
 
-##### `/users/public/recipes/{recipe_id}/comments`
+##### `/users/public/recipes/{recipe_id}/comments/`
 - POST
     - `public_comment`
