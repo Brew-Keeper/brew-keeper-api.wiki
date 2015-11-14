@@ -31,7 +31,7 @@
 * `bean_name` (max_length=50)
 * `roast`  (max_length=15)
 * `grind`  (max_length=30)
-* `total_bean_amount`
+* `total_bean_amount` (float)
 * `bean_units`  (max_length=12)
 * `water_type`  (max_length=50)
 * `total_water_amount`
