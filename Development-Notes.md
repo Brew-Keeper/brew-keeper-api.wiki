@@ -82,13 +82,15 @@
 **Comment**
 * `user` (R)
 * `recipe` (R)
-* `body` (R)
+* `public_comment` (R)
+
+(stretch)
 * `timestamp` (R) (C)
 
 **Rating**
 * `user` (R)
 * `recipe` (R)
-* `stars` (R)
+* `public_rating` (R)
 
 ## ENDPOINTS
 **NOTE: all prefixed with `https://brew-keeper-api.herokuapp.com/api`**
@@ -119,7 +121,7 @@ TBD
         - `rating`
         - `last_brewed_on`
         - `created_on`
-        - `public_status`
+        - `public_status` (stretch)
 
 
 ##### `/user/{username}/recipes/{recipe_id}/` (authentication required)
