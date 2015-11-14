@@ -76,7 +76,7 @@
 * `timestamp` (R) (C)
 
 
-**Comment**
+**PublicComment**
 * `user` (R)
 * `recipe` (R)
 * `public_comment` (R)
@@ -84,7 +84,7 @@
 (stretch)
 * `timestamp` (R) (C)
 
-**Rating**
+**PublicRating**
 * `user` (R)
 * `recipe` (R)
 * `public_rating` (R)
