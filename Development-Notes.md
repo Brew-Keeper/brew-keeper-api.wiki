@@ -39,6 +39,7 @@
 * `temp`
 * `brew_count` (R)
 * `total_duration` (R) (C)
+* `average_rating` (visible on public recipes only)
 
 
 (stretch):
