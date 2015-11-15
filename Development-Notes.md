@@ -121,6 +121,14 @@ TBD
         - `created_on`
         - `public_status` (stretch)
 
+- QUERYSTRINGS
+    - `?search=MYQUERYSTRING
+        - includes: `title`, `bean_name`, `roast`, `step_body`, `body` (brewnote_body)
+    - `?ordering={see below}
+        - `rating`
+        - `average_rating`
+        - `brew_count`
+        - `created_on`
 
 ##### `/user/{username}/recipes/{recipe_id}/` (authentication required)
 - GET
