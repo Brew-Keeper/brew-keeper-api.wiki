@@ -120,6 +120,7 @@ TBD
         - `last_brewed_on`
         - `created_on`
         - `public_status` (stretch)
+    - `combined_rating`
 
 - QUERYSTRINGS
     - `?search=MYQUERYSTRING
@@ -133,6 +134,7 @@ TBD
 ##### `/user/{username}/recipes/{recipe_id}/` (authentication required)
 - GET
     - all fields for `recipe_id`
+    - `combined_rating`
 - PATCH
     - `recipe_id`
     - changed fields
